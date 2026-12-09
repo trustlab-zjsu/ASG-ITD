@@ -118,17 +118,19 @@ done
 
 ## Citation
 
-If you use this work, please cite the [paper](https://doi.org/10.3390/electronics13244885).
+The BibTeX below is the original Google Scholar export.
+
+[Published paper](https://doi.org/10.3390/electronics13244885) · [Google Scholar](https://scholar.google.com/scholar?q=%22Detect+Insider+Threat+with+Associated+Session+Graph%22)
 
 ```bibtex
 @article{ding2024detect,
-  title = {Detect Insider Threat with Associated Session Graph},
-  author = {Ding, Junmei and Qian, Peng and Ma, Jing and Wang, Zhiqiang and Lu, Yueming and Xie, Xiaqing},
-  journal = {Electronics},
-  year = {2024},
-  volume = {13},
-  number = {24},
-  pages = {4885},
-  doi = {10.3390/electronics13244885}
+  title={Detect insider threat with associated session graph},
+  author={Ding, Junmei and Qian, Peng and Ma, Jing and Wang, Zhiqiang and Lu, Yueming and Xie, Xiaqing},
+  journal={Electronics},
+  volume={13},
+  number={24},
+  pages={4885},
+  year={2024},
+  publisher={MDPI}
 }
 ```
