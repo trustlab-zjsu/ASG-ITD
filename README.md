@@ -115,3 +115,20 @@ done
 ### Reference
 1. The code borrows from [graph_unet](https://github.com/bknyaz/graph_nn)
 2. Thomas N. Kipf, Max Welling, Semi-Supervised Classification with Graph Convolutional Networks, ICLR 2017
+
+## Citation
+
+If you use this work, please cite the [paper](https://doi.org/10.3390/electronics13244885).
+
+```bibtex
+@article{ding2024detect,
+  title = {Detect Insider Threat with Associated Session Graph},
+  author = {Ding, Junmei and Qian, Peng and Ma, Jing and Wang, Zhiqiang and Lu, Yueming and Xie, Xiaqing},
+  journal = {Electronics},
+  year = {2024},
+  volume = {13},
+  number = {24},
+  pages = {4885},
+  doi = {10.3390/electronics13244885}
+}
+```
