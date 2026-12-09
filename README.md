@@ -118,8 +118,6 @@ done
 
 ## Citation
 
-The BibTeX below is the original Google Scholar export.
-
 [Published paper](https://doi.org/10.3390/electronics13244885) · [Google Scholar](https://scholar.google.com/scholar?q=%22Detect+Insider+Threat+with+Associated+Session+Graph%22)
 
 ```bibtex
